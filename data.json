@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetched_at_utc": "2026-11-29T20:10:34.776Z",
+  "fetched_at_utc": "2026-11-29T21:00:26.808Z",
   "underlying": {
     "futures_price": 3668.5,
     "change": 3.7530403303354207,
@@ -144233,5 +144233,5 @@
     ]
   },
   "updated_by": "github-actions-via-worker",
-  "updated_at_utc": "2026-11-29T20:10:34.851884+00:00"
+  "updated_at_utc": "2026-11-29T21:00:26.889951+00:00"
 }
