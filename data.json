@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "fetched_at_utc": "2026-11-30T22:13:53.855Z",
+  "fetched_at_utc": "2026-11-30T23:26:07.995Z",
   "underlying": {
-    "futures_price": 3665.8,
-    "change": -0.07359956385443146,
-    "volume": 130017,
-    "open": 3684.1,
-    "high": 3731.3,
-    "low": 3634.6
+    "futures_price": 3657.9,
+    "change": -0.2155054831141931,
+    "volume": 728,
+    "open": 3653,
+    "high": 3661.4,
+    "low": 3650.2
   },
   "expirations": [
     "20261130",
@@ -2687,7 +2687,7 @@
       {
         "strike": 3610,
         "call_vol": 11,
-        "put_vol": 14,
+        "put_vol": 1,
         "call_oi": 0,
         "put_oi": 22,
         "call_iv": null,
@@ -2759,7 +2759,7 @@
       {
         "strike": 3650,
         "call_vol": 11,
-        "put_vol": 229,
+        "put_vol": 2,
         "call_oi": 60,
         "put_oi": 20,
         "call_iv": null,
@@ -2776,7 +2776,7 @@
       },
       {
         "strike": 3660,
-        "call_vol": 19,
+        "call_vol": 1,
         "put_vol": 52,
         "call_oi": 14,
         "put_oi": 3,
@@ -2785,7 +2785,7 @@
       },
       {
         "strike": 3665,
-        "call_vol": 21,
+        "call_vol": 3,
         "put_vol": 38,
         "call_oi": 3,
         "put_oi": 3,
@@ -2794,7 +2794,7 @@
       },
       {
         "strike": 3670,
-        "call_vol": 9,
+        "call_vol": 10,
         "put_vol": 6,
         "call_oi": 5,
         "put_oi": 0,
@@ -2920,7 +2920,7 @@
       },
       {
         "strike": 3740,
-        "call_vol": 46,
+        "call_vol": 1,
         "put_vol": 5,
         "call_oi": 11,
         "put_oi": 0,
@@ -3868,7 +3868,7 @@
       {
         "strike": 3250,
         "call_vol": 0,
-        "put_vol": 3,
+        "put_vol": 1,
         "call_oi": 0,
         "put_oi": 27,
         "call_iv": null,
@@ -4947,7 +4947,7 @@
       },
       {
         "strike": 3850,
-        "call_vol": 2,
+        "call_vol": 1,
         "put_vol": 12,
         "call_oi": 62,
         "put_oi": 12,
@@ -6497,7 +6497,7 @@
       },
       {
         "strike": 3700,
-        "call_vol": 57,
+        "call_vol": 50,
         "put_vol": 4,
         "call_oi": 32,
         "put_oi": 28,
@@ -8173,7 +8173,7 @@
       },
       {
         "strike": 3695,
-        "call_vol": 3,
+        "call_vol": 5,
         "put_vol": 0,
         "call_oi": 0,
         "put_oi": 0,
@@ -8182,7 +8182,7 @@
       },
       {
         "strike": 3700,
-        "call_vol": 118,
+        "call_vol": 10,
         "put_vol": 13,
         "call_oi": 196,
         "put_oi": 36,
@@ -15065,7 +15065,7 @@
       {
         "strike": 3500,
         "call_vol": 0,
-        "put_vol": 0,
+        "put_vol": 1,
         "call_oi": 0,
         "put_oi": 1,
         "call_iv": null,
@@ -17195,7 +17195,7 @@
       {
         "strike": 3300,
         "call_vol": 1,
-        "put_vol": 455,
+        "put_vol": 1,
         "call_oi": 20,
         "put_oi": 1560,
         "call_iv": null,
@@ -22833,7 +22833,7 @@
       {
         "strike": 3115,
         "call_vol": 0,
-        "put_vol": 4,
+        "put_vol": 6,
         "call_oi": 0,
         "put_oi": 9,
         "call_iv": null,
@@ -146216,5 +146216,5 @@
     ]
   },
   "updated_by": "github-actions-via-worker",
-  "updated_at_utc": "2026-11-30T22:13:53.984155+00:00"
+  "updated_at_utc": "2026-11-30T23:26:08.147710+00:00"
 }
