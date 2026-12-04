@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetched_at_utc": "2026-12-04T22:49:00.224Z",
+  "fetched_at_utc": "2026-12-04T23:50:21.769Z",
   "underlying": {
     "futures_price": 3783.3,
     "change": 0.32883396536636056,
@@ -17260,7 +17260,7 @@
         "strike": 4500,
         "call_vol": 589,
         "put_vol": 2,
-        "call_oi": 3866,
+        "call_oi": 3867,
         "put_oi": 283,
         "call_iv": null,
         "put_iv": null
@@ -24427,7 +24427,7 @@
         "strike": 4200,
         "call_vol": 148,
         "put_vol": 1,
-        "call_oi": 2803,
+        "call_oi": 2805,
         "put_oi": 556,
         "call_iv": null,
         "put_iv": null
@@ -24607,7 +24607,7 @@
         "strike": 4300,
         "call_vol": 371,
         "put_vol": 2,
-        "call_oi": 1904,
+        "call_oi": 1905,
         "put_oi": 242,
         "call_iv": null,
         "put_iv": null
@@ -25867,7 +25867,7 @@
         "strike": 5000,
         "call_vol": 7,
         "put_vol": 12,
-        "call_oi": 4895,
+        "call_oi": 4896,
         "put_oi": 73,
         "call_iv": null,
         "put_iv": null
@@ -145901,5 +145901,5 @@
     ]
   },
   "updated_by": "github-actions-via-worker",
-  "updated_at_utc": "2026-12-04T22:49:00.292770+00:00"
+  "updated_at_utc": "2026-12-04T23:50:21.932464+00:00"
 }
