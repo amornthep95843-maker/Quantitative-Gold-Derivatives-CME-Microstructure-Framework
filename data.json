@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "fetched_at_utc": "2026-12-07T21:52:52.596Z",
+  "fetched_at_utc": "2026-12-07T22:55:55.880Z",
   "underlying": {
-    "futures_price": 3803.5,
-    "change": 0.5339254090344361,
-    "volume": 125843,
+    "futures_price": 3784.8,
+    "change": 0.039647926413448574,
+    "volume": 126245,
     "open": 3825.6,
     "high": 3847.8,
     "low": 3771.6
@@ -3010,7 +3010,7 @@
       },
       {
         "strike": 3800,
-        "call_vol": 275,
+        "call_vol": 276,
         "put_vol": 162,
         "call_oi": 295,
         "put_oi": 33,
@@ -3055,7 +3055,7 @@
       },
       {
         "strike": 3825,
-        "call_vol": 167,
+        "call_vol": 168,
         "put_vol": 52,
         "call_oi": 143,
         "put_oi": 9,
@@ -3145,7 +3145,7 @@
       },
       {
         "strike": 3875,
-        "call_vol": 174,
+        "call_vol": 175,
         "put_vol": 1,
         "call_oi": 69,
         "put_oi": 27,
@@ -4678,7 +4678,7 @@
       {
         "strike": 3700,
         "call_vol": 4,
-        "put_vol": 117,
+        "put_vol": 122,
         "call_oi": 185,
         "put_oi": 128,
         "call_iv": null,
@@ -8551,7 +8551,7 @@
       },
       {
         "strike": 3975,
-        "call_vol": 26,
+        "call_vol": 27,
         "put_vol": 0,
         "call_oi": 72,
         "put_oi": 1,
@@ -9274,7 +9274,7 @@
       {
         "strike": 3800,
         "call_vol": 2,
-        "put_vol": 0,
+        "put_vol": 6,
         "call_oi": 32,
         "put_oi": 1,
         "call_iv": null,
@@ -9681,7 +9681,7 @@
       {
         "strike": 3525,
         "call_vol": 0,
-        "put_vol": 2,
+        "put_vol": 4,
         "call_oi": 3,
         "put_oi": 17,
         "call_iv": null,
@@ -14674,7 +14674,7 @@
       {
         "strike": 3475,
         "call_vol": 1,
-        "put_vol": 11,
+        "put_vol": 12,
         "call_oi": 8,
         "put_oi": 393,
         "call_iv": null,
@@ -14719,7 +14719,7 @@
       {
         "strike": 3500,
         "call_vol": 1,
-        "put_vol": 516,
+        "put_vol": 517,
         "call_oi": 203,
         "put_oi": 3556,
         "call_iv": null,
@@ -15348,7 +15348,7 @@
       },
       {
         "strike": 3850,
-        "call_vol": 235,
+        "call_vol": 245,
         "put_vol": 161,
         "call_oi": 1593,
         "put_oi": 1190,
@@ -145550,5 +145550,5 @@
     ]
   },
   "updated_by": "github-actions-via-worker",
-  "updated_at_utc": "2026-12-07T21:52:52.759824+00:00"
+  "updated_at_utc": "2026-12-07T22:55:55.987445+00:00"
 }
