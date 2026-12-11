@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "fetched_at_utc": "2026-12-11T22:36:47.867Z",
+  "fetched_at_utc": "2026-12-11T23:43:55.786Z",
   "underlying": {
     "futures_price": 3743.7,
     "change": -0.056062790325173896,
-    "volume": 123580,
+    "volume": 123742,
     "open": 3704.9,
     "high": 3763.1,
     "low": 3662.3
@@ -144596,5 +144596,5 @@
     ]
   },
   "updated_by": "github-actions-via-worker",
-  "updated_at_utc": "2026-12-11T22:36:47.951307+00:00"
+  "updated_at_utc": "2026-12-11T23:43:55.906654+00:00"
 }
