@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetched_at_utc": "2026-12-14T18:55:06.079Z",
+  "fetched_at_utc": "2026-12-14T20:13:45.389Z",
   "underlying": {
     "futures_price": 3713.5,
     "change": -0.8066885701311489,
@@ -1976,7 +1976,7 @@
       {
         "strike": 3445,
         "call_vol": 0,
-        "put_vol": 0,
+        "put_vol": 62,
         "call_oi": 0,
         "put_oi": 0,
         "call_iv": null,
@@ -1985,7 +1985,7 @@
       {
         "strike": 3450,
         "call_vol": 0,
-        "put_vol": 3,
+        "put_vol": 4,
         "call_oi": 0,
         "put_oi": 6,
         "call_iv": null,
@@ -2156,7 +2156,7 @@
       {
         "strike": 3545,
         "call_vol": 0,
-        "put_vol": 5,
+        "put_vol": 6,
         "call_oi": 0,
         "put_oi": 0,
         "call_iv": null,
@@ -2165,7 +2165,7 @@
       {
         "strike": 3550,
         "call_vol": 8,
-        "put_vol": 29,
+        "put_vol": 39,
         "call_oi": 7,
         "put_oi": 223,
         "call_iv": null,
@@ -2219,7 +2219,7 @@
       {
         "strike": 3580,
         "call_vol": 0,
-        "put_vol": 21,
+        "put_vol": 22,
         "call_oi": 0,
         "put_oi": 0,
         "call_iv": null,
@@ -2228,7 +2228,7 @@
       {
         "strike": 3585,
         "call_vol": 0,
-        "put_vol": 3,
+        "put_vol": 5,
         "call_oi": 0,
         "put_oi": 0,
         "call_iv": null,
@@ -2255,7 +2255,7 @@
       {
         "strike": 3600,
         "call_vol": 0,
-        "put_vol": 296,
+        "put_vol": 301,
         "call_oi": 2,
         "put_oi": 106,
         "call_iv": null,
@@ -2282,7 +2282,7 @@
       {
         "strike": 3615,
         "call_vol": 0,
-        "put_vol": 13,
+        "put_vol": 17,
         "call_oi": 0,
         "put_oi": 13,
         "call_iv": null,
@@ -2300,7 +2300,7 @@
       {
         "strike": 3625,
         "call_vol": 1,
-        "put_vol": 28,
+        "put_vol": 47,
         "call_oi": 21,
         "put_oi": 41,
         "call_iv": null,
@@ -2318,7 +2318,7 @@
       {
         "strike": 3635,
         "call_vol": 0,
-        "put_vol": 7,
+        "put_vol": 10,
         "call_oi": 0,
         "put_oi": 14,
         "call_iv": null,
@@ -2336,7 +2336,7 @@
       {
         "strike": 3645,
         "call_vol": 0,
-        "put_vol": 50,
+        "put_vol": 52,
         "call_oi": 1,
         "put_oi": 3,
         "call_iv": null,
@@ -2345,7 +2345,7 @@
       {
         "strike": 3650,
         "call_vol": 1,
-        "put_vol": 264,
+        "put_vol": 309,
         "call_oi": 64,
         "put_oi": 99,
         "call_iv": null,
@@ -2354,7 +2354,7 @@
       {
         "strike": 3655,
         "call_vol": 0,
-        "put_vol": 33,
+        "put_vol": 34,
         "call_oi": 0,
         "put_oi": 3,
         "call_iv": null,
@@ -2363,7 +2363,7 @@
       {
         "strike": 3660,
         "call_vol": 0,
-        "put_vol": 42,
+        "put_vol": 46,
         "call_oi": 0,
         "put_oi": 2,
         "call_iv": null,
@@ -2372,7 +2372,7 @@
       {
         "strike": 3665,
         "call_vol": 0,
-        "put_vol": 4,
+        "put_vol": 7,
         "call_oi": 0,
         "put_oi": 1,
         "call_iv": null,
@@ -2381,7 +2381,7 @@
       {
         "strike": 3670,
         "call_vol": 0,
-        "put_vol": 54,
+        "put_vol": 56,
         "call_oi": 0,
         "put_oi": 60,
         "call_iv": null,
@@ -2389,8 +2389,8 @@
       },
       {
         "strike": 3675,
-        "call_vol": 3,
-        "put_vol": 41,
+        "call_vol": 38,
+        "put_vol": 91,
         "call_oi": 58,
         "put_oi": 106,
         "call_iv": null,
@@ -2407,8 +2407,8 @@
       },
       {
         "strike": 3685,
-        "call_vol": 13,
-        "put_vol": 6,
+        "call_vol": 29,
+        "put_vol": 33,
         "call_oi": 0,
         "put_oi": 1,
         "call_iv": null,
@@ -2416,8 +2416,8 @@
       },
       {
         "strike": 3690,
-        "call_vol": 57,
-        "put_vol": 38,
+        "call_vol": 76,
+        "put_vol": 58,
         "call_oi": 0,
         "put_oi": 4,
         "call_iv": null,
@@ -2434,7 +2434,7 @@
       },
       {
         "strike": 3700,
-        "call_vol": 39,
+        "call_vol": 46,
         "put_vol": 54,
         "call_oi": 35,
         "put_oi": 68,
@@ -2444,7 +2444,7 @@
       {
         "strike": 3705,
         "call_vol": 12,
-        "put_vol": 3,
+        "put_vol": 4,
         "call_oi": 2,
         "put_oi": 4,
         "call_iv": null,
@@ -2452,8 +2452,8 @@
       },
       {
         "strike": 3710,
-        "call_vol": 20,
-        "put_vol": 8,
+        "call_vol": 22,
+        "put_vol": 9,
         "call_oi": 5,
         "put_oi": 6,
         "call_iv": null,
@@ -2462,7 +2462,7 @@
       {
         "strike": 3715,
         "call_vol": 30,
-        "put_vol": 3,
+        "put_vol": 4,
         "call_oi": 2,
         "put_oi": 12,
         "call_iv": null,
@@ -2470,7 +2470,7 @@
       },
       {
         "strike": 3720,
-        "call_vol": 63,
+        "call_vol": 67,
         "put_vol": 8,
         "call_oi": 1,
         "put_oi": 6,
@@ -2479,7 +2479,7 @@
       },
       {
         "strike": 3725,
-        "call_vol": 324,
+        "call_vol": 327,
         "put_vol": 4,
         "call_oi": 81,
         "put_oi": 61,
@@ -2488,7 +2488,7 @@
       },
       {
         "strike": 3730,
-        "call_vol": 30,
+        "call_vol": 31,
         "put_vol": 13,
         "call_oi": 4,
         "put_oi": 2,
@@ -2506,7 +2506,7 @@
       },
       {
         "strike": 3740,
-        "call_vol": 47,
+        "call_vol": 51,
         "put_vol": 0,
         "call_oi": 8,
         "put_oi": 3,
@@ -2515,7 +2515,7 @@
       },
       {
         "strike": 3745,
-        "call_vol": 39,
+        "call_vol": 46,
         "put_vol": 2,
         "call_oi": 2,
         "put_oi": 4,
@@ -2524,7 +2524,7 @@
       },
       {
         "strike": 3750,
-        "call_vol": 92,
+        "call_vol": 101,
         "put_vol": 86,
         "call_oi": 23,
         "put_oi": 118,
@@ -2542,7 +2542,7 @@
       },
       {
         "strike": 3760,
-        "call_vol": 100,
+        "call_vol": 120,
         "put_vol": 14,
         "call_oi": 2,
         "put_oi": 14,
@@ -2560,7 +2560,7 @@
       },
       {
         "strike": 3770,
-        "call_vol": 41,
+        "call_vol": 45,
         "put_vol": 0,
         "call_oi": 3,
         "put_oi": 1,
@@ -2569,7 +2569,7 @@
       },
       {
         "strike": 3775,
-        "call_vol": 45,
+        "call_vol": 48,
         "put_vol": 24,
         "call_oi": 25,
         "put_oi": 17,
@@ -2596,7 +2596,7 @@
       },
       {
         "strike": 3790,
-        "call_vol": 6,
+        "call_vol": 8,
         "put_vol": 29,
         "call_oi": 22,
         "put_oi": 29,
@@ -2614,7 +2614,7 @@
       },
       {
         "strike": 3800,
-        "call_vol": 28,
+        "call_vol": 29,
         "put_vol": 3,
         "call_oi": 39,
         "put_oi": 29,
@@ -2632,7 +2632,7 @@
       },
       {
         "strike": 3810,
-        "call_vol": 1,
+        "call_vol": 2,
         "put_vol": 0,
         "call_oi": 3,
         "put_oi": 1,
@@ -2659,7 +2659,7 @@
       },
       {
         "strike": 3825,
-        "call_vol": 9,
+        "call_vol": 12,
         "put_vol": 18,
         "call_oi": 51,
         "put_oi": 16,
@@ -2695,7 +2695,7 @@
       },
       {
         "strike": 3845,
-        "call_vol": 22,
+        "call_vol": 35,
         "put_vol": 0,
         "call_oi": 0,
         "put_oi": 0,
@@ -2749,7 +2749,7 @@
       },
       {
         "strike": 3875,
-        "call_vol": 2,
+        "call_vol": 3,
         "put_vol": 9,
         "call_oi": 38,
         "put_oi": 7,
@@ -3643,7 +3643,7 @@
       {
         "strike": 3400,
         "call_vol": 0,
-        "put_vol": 9,
+        "put_vol": 1,
         "call_oi": 5,
         "put_oi": 20,
         "call_iv": null,
@@ -3868,7 +3868,7 @@
       {
         "strike": 3525,
         "call_vol": 0,
-        "put_vol": 78,
+        "put_vol": 81,
         "call_oi": 0,
         "put_oi": 137,
         "call_iv": null,
@@ -3913,7 +3913,7 @@
       {
         "strike": 3550,
         "call_vol": 0,
-        "put_vol": 38,
+        "put_vol": 43,
         "call_oi": 1,
         "put_oi": 117,
         "call_iv": null,
@@ -3958,7 +3958,7 @@
       {
         "strike": 3575,
         "call_vol": 0,
-        "put_vol": 35,
+        "put_vol": 36,
         "call_oi": 8,
         "put_oi": 27,
         "call_iv": null,
@@ -4003,7 +4003,7 @@
       {
         "strike": 3600,
         "call_vol": 3,
-        "put_vol": 32,
+        "put_vol": 39,
         "call_oi": 16,
         "put_oi": 123,
         "call_iv": null,
@@ -4011,7 +4011,7 @@
       },
       {
         "strike": 3605,
-        "call_vol": 0,
+        "call_vol": 1,
         "put_vol": 0,
         "call_oi": 1,
         "put_oi": 0,
@@ -4030,7 +4030,7 @@
       {
         "strike": 3615,
         "call_vol": 0,
-        "put_vol": 19,
+        "put_vol": 24,
         "call_oi": 0,
         "put_oi": 1,
         "call_iv": null,
@@ -4039,7 +4039,7 @@
       {
         "strike": 3620,
         "call_vol": 0,
-        "put_vol": 18,
+        "put_vol": 22,
         "call_oi": 0,
         "put_oi": 0,
         "call_iv": null,
@@ -4048,7 +4048,7 @@
       {
         "strike": 3625,
         "call_vol": 3,
-        "put_vol": 29,
+        "put_vol": 33,
         "call_oi": 27,
         "put_oi": 56,
         "call_iv": null,
@@ -4066,7 +4066,7 @@
       {
         "strike": 3635,
         "call_vol": 0,
-        "put_vol": 34,
+        "put_vol": 36,
         "call_oi": 0,
         "put_oi": 3,
         "call_iv": null,
@@ -4084,7 +4084,7 @@
       {
         "strike": 3645,
         "call_vol": 0,
-        "put_vol": 6,
+        "put_vol": 10,
         "call_oi": 0,
         "put_oi": 0,
         "call_iv": null,
@@ -4093,7 +4093,7 @@
       {
         "strike": 3650,
         "call_vol": 15,
-        "put_vol": 54,
+        "put_vol": 65,
         "call_oi": 17,
         "put_oi": 79,
         "call_iv": null,
@@ -4129,7 +4129,7 @@
       {
         "strike": 3670,
         "call_vol": 0,
-        "put_vol": 17,
+        "put_vol": 67,
         "call_oi": 1,
         "put_oi": 50,
         "call_iv": null,
@@ -4138,7 +4138,7 @@
       {
         "strike": 3675,
         "call_vol": 3,
-        "put_vol": 16,
+        "put_vol": 66,
         "call_oi": 13,
         "put_oi": 95,
         "call_iv": null,
@@ -4155,7 +4155,7 @@
       },
       {
         "strike": 3685,
-        "call_vol": 0,
+        "call_vol": 3,
         "put_vol": 0,
         "call_oi": 0,
         "put_oi": 0,
@@ -4183,7 +4183,7 @@
       {
         "strike": 3700,
         "call_vol": 3,
-        "put_vol": 6,
+        "put_vol": 7,
         "call_oi": 12,
         "put_oi": 295,
         "call_iv": null,
@@ -4201,7 +4201,7 @@
       {
         "strike": 3710,
         "call_vol": 5,
-        "put_vol": 3,
+        "put_vol": 4,
         "call_oi": 0,
         "put_oi": 5,
         "call_iv": null,
@@ -4209,8 +4209,8 @@
       },
       {
         "strike": 3715,
-        "call_vol": 17,
-        "put_vol": 0,
+        "call_vol": 39,
+        "put_vol": 19,
         "call_oi": 1,
         "put_oi": 0,
         "call_iv": null,
@@ -4218,7 +4218,7 @@
       },
       {
         "strike": 3720,
-        "call_vol": 17,
+        "call_vol": 20,
         "put_vol": 3,
         "call_oi": 1,
         "put_oi": 0,
@@ -4227,7 +4227,7 @@
       },
       {
         "strike": 3725,
-        "call_vol": 38,
+        "call_vol": 41,
         "put_vol": 25,
         "call_oi": 32,
         "put_oi": 28,
@@ -4236,7 +4236,7 @@
       },
       {
         "strike": 3730,
-        "call_vol": 19,
+        "call_vol": 20,
         "put_vol": 4,
         "call_oi": 2,
         "put_oi": 0,
@@ -4254,7 +4254,7 @@
       },
       {
         "strike": 3740,
-        "call_vol": 20,
+        "call_vol": 26,
         "put_vol": 0,
         "call_oi": 13,
         "put_oi": 4,
@@ -4272,8 +4272,8 @@
       },
       {
         "strike": 3750,
-        "call_vol": 35,
-        "put_vol": 3,
+        "call_vol": 40,
+        "put_vol": 4,
         "call_oi": 39,
         "put_oi": 36,
         "call_iv": null,
@@ -4308,7 +4308,7 @@
       },
       {
         "strike": 3770,
-        "call_vol": 20,
+        "call_vol": 21,
         "put_vol": 0,
         "call_oi": 0,
         "put_oi": 0,
@@ -4326,7 +4326,7 @@
       },
       {
         "strike": 3780,
-        "call_vol": 16,
+        "call_vol": 17,
         "put_vol": 0,
         "call_oi": 0,
         "put_oi": 0,
@@ -4362,7 +4362,7 @@
       },
       {
         "strike": 3800,
-        "call_vol": 211,
+        "call_vol": 241,
         "put_vol": 7,
         "call_oi": 98,
         "put_oi": 23,
@@ -5634,7 +5634,7 @@
       {
         "strike": 3600,
         "call_vol": 1,
-        "put_vol": 80,
+        "put_vol": 81,
         "call_oi": 9,
         "put_oi": 236,
         "call_iv": null,
@@ -5724,7 +5724,7 @@
       {
         "strike": 3650,
         "call_vol": 2,
-        "put_vol": 45,
+        "put_vol": 46,
         "call_oi": 20,
         "put_oi": 80,
         "call_iv": null,
@@ -5768,8 +5768,8 @@
       },
       {
         "strike": 3675,
-        "call_vol": 6,
-        "put_vol": 35,
+        "call_vol": 7,
+        "put_vol": 40,
         "call_oi": 24,
         "put_oi": 86,
         "call_iv": null,
@@ -5858,7 +5858,7 @@
       },
       {
         "strike": 3725,
-        "call_vol": 25,
+        "call_vol": 27,
         "put_vol": 7,
         "call_oi": 45,
         "put_oi": 83,
@@ -5876,7 +5876,7 @@
       },
       {
         "strike": 3735,
-        "call_vol": 5,
+        "call_vol": 6,
         "put_vol": 0,
         "call_oi": 0,
         "put_oi": 0,
@@ -5903,7 +5903,7 @@
       },
       {
         "strike": 3750,
-        "call_vol": 56,
+        "call_vol": 57,
         "put_vol": 3,
         "call_oi": 210,
         "put_oi": 192,
@@ -5939,7 +5939,7 @@
       },
       {
         "strike": 3770,
-        "call_vol": 39,
+        "call_vol": 40,
         "put_vol": 0,
         "call_oi": 3,
         "put_oi": 0,
@@ -5993,7 +5993,7 @@
       },
       {
         "strike": 3800,
-        "call_vol": 27,
+        "call_vol": 99,
         "put_vol": 6,
         "call_oi": 138,
         "put_oi": 85,
@@ -7139,7 +7139,7 @@
       {
         "strike": 3560,
         "call_vol": 0,
-        "put_vol": 3,
+        "put_vol": 7,
         "call_oi": 0,
         "put_oi": 0,
         "call_iv": null,
@@ -7166,7 +7166,7 @@
       {
         "strike": 3575,
         "call_vol": 2,
-        "put_vol": 19,
+        "put_vol": 23,
         "call_oi": 4,
         "put_oi": 297,
         "call_iv": null,
@@ -7211,7 +7211,7 @@
       {
         "strike": 3600,
         "call_vol": 1,
-        "put_vol": 185,
+        "put_vol": 240,
         "call_oi": 13,
         "put_oi": 509,
         "call_iv": null,
@@ -7256,7 +7256,7 @@
       {
         "strike": 3625,
         "call_vol": 2,
-        "put_vol": 81,
+        "put_vol": 83,
         "call_oi": 19,
         "put_oi": 297,
         "call_iv": null,
@@ -7301,7 +7301,7 @@
       {
         "strike": 3650,
         "call_vol": 2,
-        "put_vol": 141,
+        "put_vol": 142,
         "call_oi": 30,
         "put_oi": 311,
         "call_iv": null,
@@ -7390,8 +7390,8 @@
       },
       {
         "strike": 3700,
-        "call_vol": 73,
-        "put_vol": 64,
+        "call_vol": 75,
+        "put_vol": 66,
         "call_oi": 87,
         "put_oi": 723,
         "call_iv": null,
@@ -7435,7 +7435,7 @@
       },
       {
         "strike": 3725,
-        "call_vol": 35,
+        "call_vol": 40,
         "put_vol": 23,
         "call_oi": 361,
         "put_oi": 57,
@@ -7480,7 +7480,7 @@
       },
       {
         "strike": 3750,
-        "call_vol": 161,
+        "call_vol": 163,
         "put_vol": 21,
         "call_oi": 488,
         "put_oi": 242,
@@ -7570,7 +7570,7 @@
       },
       {
         "strike": 3800,
-        "call_vol": 52,
+        "call_vol": 111,
         "put_vol": 19,
         "call_oi": 276,
         "put_oi": 37,
@@ -7597,7 +7597,7 @@
       },
       {
         "strike": 3815,
-        "call_vol": 0,
+        "call_vol": 2,
         "put_vol": 0,
         "call_oi": 0,
         "put_oi": 0,
@@ -7660,7 +7660,7 @@
       },
       {
         "strike": 3850,
-        "call_vol": 32,
+        "call_vol": 34,
         "put_vol": 2,
         "call_oi": 483,
         "put_oi": 5,
@@ -7840,7 +7840,7 @@
       },
       {
         "strike": 3950,
-        "call_vol": 15,
+        "call_vol": 17,
         "put_vol": 0,
         "call_oi": 554,
         "put_oi": 0,
@@ -8401,7 +8401,7 @@
       {
         "strike": 3525,
         "call_vol": 0,
-        "put_vol": 9,
+        "put_vol": 12,
         "call_oi": 0,
         "put_oi": 276,
         "call_iv": null,
@@ -8526,7 +8526,7 @@
       },
       {
         "strike": 3875,
-        "call_vol": 57,
+        "call_vol": 67,
         "put_vol": 0,
         "call_oi": 14,
         "put_oi": 1,
@@ -8763,7 +8763,7 @@
       {
         "strike": 3225,
         "call_vol": 0,
-        "put_vol": 1,
+        "put_vol": 2,
         "call_oi": 0,
         "put_oi": 1,
         "call_iv": null,
@@ -8915,7 +8915,7 @@
       },
       {
         "strike": 3650,
-        "call_vol": 0,
+        "call_vol": 4,
         "put_vol": 7,
         "call_oi": 0,
         "put_oi": 120,
@@ -8925,7 +8925,7 @@
       {
         "strike": 3675,
         "call_vol": 0,
-        "put_vol": 2,
+        "put_vol": 7,
         "call_oi": 1,
         "put_oi": 76,
         "call_iv": null,
@@ -8934,7 +8934,7 @@
       {
         "strike": 3700,
         "call_vol": 2,
-        "put_vol": 2,
+        "put_vol": 52,
         "call_oi": 15,
         "put_oi": 110,
         "call_iv": null,
@@ -11162,7 +11162,7 @@
       },
       {
         "strike": 3340,
-        "call_vol": 0,
+        "call_vol": 1,
         "put_vol": 3,
         "call_oi": 1,
         "put_oi": 86,
@@ -11171,7 +11171,7 @@
       },
       {
         "strike": 3345,
-        "call_vol": 1,
+        "call_vol": 2,
         "put_vol": 19,
         "call_oi": 3,
         "put_oi": 31,
@@ -11270,7 +11270,7 @@
       },
       {
         "strike": 3400,
-        "call_vol": 1,
+        "call_vol": 2,
         "put_vol": 316,
         "call_oi": 294,
         "put_oi": 2831,
@@ -11316,7 +11316,7 @@
       {
         "strike": 3425,
         "call_vol": 1,
-        "put_vol": 5,
+        "put_vol": 9,
         "call_oi": 0,
         "put_oi": 99,
         "call_iv": null,
@@ -11343,7 +11343,7 @@
       {
         "strike": 3440,
         "call_vol": 1,
-        "put_vol": 25,
+        "put_vol": 32,
         "call_oi": 8,
         "put_oi": 229,
         "call_iv": null,
@@ -11361,7 +11361,7 @@
       {
         "strike": 3450,
         "call_vol": 2,
-        "put_vol": 478,
+        "put_vol": 488,
         "call_oi": 384,
         "put_oi": 1618,
         "call_iv": null,
@@ -11379,7 +11379,7 @@
       {
         "strike": 3460,
         "call_vol": 1,
-        "put_vol": 15,
+        "put_vol": 16,
         "call_oi": 5,
         "put_oi": 61,
         "call_iv": null,
@@ -11397,7 +11397,7 @@
       {
         "strike": 3470,
         "call_vol": 3,
-        "put_vol": 31,
+        "put_vol": 35,
         "call_oi": 8,
         "put_oi": 288,
         "call_iv": null,
@@ -11406,7 +11406,7 @@
       {
         "strike": 3475,
         "call_vol": 1,
-        "put_vol": 70,
+        "put_vol": 76,
         "call_oi": 7,
         "put_oi": 462,
         "call_iv": null,
@@ -11415,7 +11415,7 @@
       {
         "strike": 3480,
         "call_vol": 1,
-        "put_vol": 41,
+        "put_vol": 1,
         "call_oi": 8,
         "put_oi": 129,
         "call_iv": null,
@@ -11424,7 +11424,7 @@
       {
         "strike": 3485,
         "call_vol": 1,
-        "put_vol": 1,
+        "put_vol": 2,
         "call_oi": 21,
         "put_oi": 62,
         "call_iv": null,
@@ -11442,7 +11442,7 @@
       {
         "strike": 3495,
         "call_vol": 1,
-        "put_vol": 86,
+        "put_vol": 87,
         "call_oi": 83,
         "put_oi": 99,
         "call_iv": null,
@@ -11450,8 +11450,8 @@
       },
       {
         "strike": 3500,
-        "call_vol": 3,
-        "put_vol": 595,
+        "call_vol": 10,
+        "put_vol": 640,
         "call_oi": 203,
         "put_oi": 4475,
         "call_iv": null,
@@ -11496,7 +11496,7 @@
       {
         "strike": 3525,
         "call_vol": 1,
-        "put_vol": 116,
+        "put_vol": 141,
         "call_oi": 14,
         "put_oi": 892,
         "call_iv": null,
@@ -11505,7 +11505,7 @@
       {
         "strike": 3530,
         "call_vol": 6,
-        "put_vol": 19,
+        "put_vol": 4,
         "call_oi": 66,
         "put_oi": 56,
         "call_iv": null,
@@ -11541,7 +11541,7 @@
       {
         "strike": 3550,
         "call_vol": 3,
-        "put_vol": 370,
+        "put_vol": 371,
         "call_oi": 71,
         "put_oi": 929,
         "call_iv": null,
@@ -11559,7 +11559,7 @@
       {
         "strike": 3560,
         "call_vol": 1,
-        "put_vol": 18,
+        "put_vol": 23,
         "call_oi": 37,
         "put_oi": 103,
         "call_iv": null,
@@ -11586,7 +11586,7 @@
       {
         "strike": 3575,
         "call_vol": 2,
-        "put_vol": 57,
+        "put_vol": 58,
         "call_oi": 78,
         "put_oi": 160,
         "call_iv": null,
@@ -11595,7 +11595,7 @@
       {
         "strike": 3580,
         "call_vol": 1,
-        "put_vol": 54,
+        "put_vol": 56,
         "call_oi": 215,
         "put_oi": 120,
         "call_iv": null,
@@ -11604,7 +11604,7 @@
       {
         "strike": 3585,
         "call_vol": 1,
-        "put_vol": 28,
+        "put_vol": 30,
         "call_oi": 33,
         "put_oi": 269,
         "call_iv": null,
@@ -11613,7 +11613,7 @@
       {
         "strike": 3590,
         "call_vol": 1,
-        "put_vol": 17,
+        "put_vol": 20,
         "call_oi": 34,
         "put_oi": 111,
         "call_iv": null,
@@ -11622,7 +11622,7 @@
       {
         "strike": 3595,
         "call_vol": 3,
-        "put_vol": 22,
+        "put_vol": 25,
         "call_oi": 123,
         "put_oi": 52,
         "call_iv": null,
@@ -11631,7 +11631,7 @@
       {
         "strike": 3600,
         "call_vol": 12,
-        "put_vol": 516,
+        "put_vol": 543,
         "call_oi": 712,
         "put_oi": 2389,
         "call_iv": null,
@@ -11649,7 +11649,7 @@
       {
         "strike": 3610,
         "call_vol": 5,
-        "put_vol": 253,
+        "put_vol": 259,
         "call_oi": 121,
         "put_oi": 171,
         "call_iv": null,
@@ -11658,7 +11658,7 @@
       {
         "strike": 3615,
         "call_vol": 5,
-        "put_vol": 22,
+        "put_vol": 23,
         "call_oi": 65,
         "put_oi": 114,
         "call_iv": null,
@@ -11666,7 +11666,7 @@
       },
       {
         "strike": 3620,
-        "call_vol": 5,
+        "call_vol": 6,
         "put_vol": 29,
         "call_oi": 98,
         "put_oi": 217,
@@ -11675,8 +11675,8 @@
       },
       {
         "strike": 3625,
-        "call_vol": 8,
-        "put_vol": 23,
+        "call_vol": 10,
+        "put_vol": 26,
         "call_oi": 155,
         "put_oi": 247,
         "call_iv": null,
@@ -11685,7 +11685,7 @@
       {
         "strike": 3630,
         "call_vol": 10,
-        "put_vol": 13,
+        "put_vol": 17,
         "call_oi": 30,
         "put_oi": 74,
         "call_iv": null,
@@ -11703,7 +11703,7 @@
       {
         "strike": 3640,
         "call_vol": 6,
-        "put_vol": 20,
+        "put_vol": 21,
         "call_oi": 38,
         "put_oi": 79,
         "call_iv": null,
@@ -11720,7 +11720,7 @@
       },
       {
         "strike": 3650,
-        "call_vol": 3,
+        "call_vol": 4,
         "put_vol": 137,
         "call_oi": 244,
         "put_oi": 629,
@@ -11774,8 +11774,8 @@
       },
       {
         "strike": 3680,
-        "call_vol": 4,
-        "put_vol": 16,
+        "call_vol": 7,
+        "put_vol": 20,
         "call_oi": 52,
         "put_oi": 114,
         "call_iv": null,
@@ -11783,8 +11783,8 @@
       },
       {
         "strike": 3685,
-        "call_vol": 14,
-        "put_vol": 39,
+        "call_vol": 16,
+        "put_vol": 40,
         "call_oi": 70,
         "put_oi": 178,
         "call_iv": null,
@@ -11801,8 +11801,8 @@
       },
       {
         "strike": 3695,
-        "call_vol": 33,
-        "put_vol": 27,
+        "call_vol": 34,
+        "put_vol": 31,
         "call_oi": 94,
         "put_oi": 87,
         "call_iv": null,
@@ -11810,8 +11810,8 @@
       },
       {
         "strike": 3700,
-        "call_vol": 95,
-        "put_vol": 169,
+        "call_vol": 97,
+        "put_vol": 170,
         "call_oi": 604,
         "put_oi": 2383,
         "call_iv": null,
@@ -11819,8 +11819,8 @@
       },
       {
         "strike": 3705,
-        "call_vol": 4,
-        "put_vol": 14,
+        "call_vol": 5,
+        "put_vol": 15,
         "call_oi": 30,
         "put_oi": 135,
         "call_iv": null,
@@ -11829,7 +11829,7 @@
       {
         "strike": 3710,
         "call_vol": 10,
-        "put_vol": 21,
+        "put_vol": 22,
         "call_oi": 98,
         "put_oi": 374,
         "call_iv": null,
@@ -11846,7 +11846,7 @@
       },
       {
         "strike": 3720,
-        "call_vol": 68,
+        "call_vol": 69,
         "put_vol": 65,
         "call_oi": 148,
         "put_oi": 360,
@@ -11855,8 +11855,8 @@
       },
       {
         "strike": 3725,
-        "call_vol": 123,
-        "put_vol": 185,
+        "call_vol": 149,
+        "put_vol": 217,
         "call_oi": 188,
         "put_oi": 534,
         "call_iv": null,
@@ -11864,7 +11864,7 @@
       },
       {
         "strike": 3730,
-        "call_vol": 28,
+        "call_vol": 30,
         "put_vol": 12,
         "call_oi": 104,
         "put_oi": 245,
@@ -11873,7 +11873,7 @@
       },
       {
         "strike": 3735,
-        "call_vol": 31,
+        "call_vol": 32,
         "put_vol": 32,
         "call_oi": 97,
         "put_oi": 131,
@@ -11882,8 +11882,8 @@
       },
       {
         "strike": 3740,
-        "call_vol": 40,
-        "put_vol": 24,
+        "call_vol": 45,
+        "put_vol": 25,
         "call_oi": 385,
         "put_oi": 107,
         "call_iv": null,
@@ -11900,7 +11900,7 @@
       },
       {
         "strike": 3750,
-        "call_vol": 176,
+        "call_vol": 184,
         "put_vol": 104,
         "call_oi": 1416,
         "put_oi": 776,
@@ -11918,7 +11918,7 @@
       },
       {
         "strike": 3760,
-        "call_vol": 28,
+        "call_vol": 30,
         "put_vol": 9,
         "call_oi": 93,
         "put_oi": 246,
@@ -11927,7 +11927,7 @@
       },
       {
         "strike": 3765,
-        "call_vol": 33,
+        "call_vol": 36,
         "put_vol": 9,
         "call_oi": 381,
         "put_oi": 124,
@@ -11945,7 +11945,7 @@
       },
       {
         "strike": 3775,
-        "call_vol": 90,
+        "call_vol": 97,
         "put_vol": 23,
         "call_oi": 282,
         "put_oi": 234,
@@ -11954,7 +11954,7 @@
       },
       {
         "strike": 3780,
-        "call_vol": 24,
+        "call_vol": 25,
         "put_vol": 3,
         "call_oi": 75,
         "put_oi": 36,
@@ -11963,7 +11963,7 @@
       },
       {
         "strike": 3785,
-        "call_vol": 43,
+        "call_vol": 59,
         "put_vol": 5,
         "call_oi": 245,
         "put_oi": 88,
@@ -11972,7 +11972,7 @@
       },
       {
         "strike": 3790,
-        "call_vol": 54,
+        "call_vol": 56,
         "put_vol": 8,
         "call_oi": 307,
         "put_oi": 138,
@@ -11981,7 +11981,7 @@
       },
       {
         "strike": 3795,
-        "call_vol": 42,
+        "call_vol": 43,
         "put_vol": 2,
         "call_oi": 41,
         "put_oi": 82,
@@ -11990,8 +11990,8 @@
       },
       {
         "strike": 3800,
-        "call_vol": 337,
-        "put_vol": 162,
+        "call_vol": 369,
+        "put_vol": 163,
         "call_oi": 4110,
         "put_oi": 2350,
         "call_iv": null,
@@ -12062,8 +12062,8 @@
       },
       {
         "strike": 3840,
-        "call_vol": 50,
-        "put_vol": 1,
+        "call_vol": 51,
+        "put_vol": 2,
         "call_oi": 71,
         "put_oi": 81,
         "call_iv": null,
@@ -12125,7 +12125,7 @@
       },
       {
         "strike": 3875,
-        "call_vol": 29,
+        "call_vol": 35,
         "put_vol": 4,
         "call_oi": 375,
         "put_oi": 147,
@@ -12170,8 +12170,8 @@
       },
       {
         "strike": 3900,
-        "call_vol": 1177,
-        "put_vol": 3,
+        "call_vol": 1202,
+        "put_vol": 5,
         "call_oi": 2475,
         "put_oi": 1217,
         "call_iv": null,
@@ -12215,7 +12215,7 @@
       },
       {
         "strike": 3925,
-        "call_vol": 103,
+        "call_vol": 133,
         "put_vol": 5,
         "call_oi": 287,
         "put_oi": 54,
@@ -12261,7 +12261,7 @@
       {
         "strike": 3950,
         "call_vol": 688,
-        "put_vol": 23,
+        "put_vol": 24,
         "call_oi": 3657,
         "put_oi": 734,
         "call_iv": null,
@@ -12350,7 +12350,7 @@
       },
       {
         "strike": 4000,
-        "call_vol": 743,
+        "call_vol": 770,
         "put_vol": 18,
         "call_oi": 4337,
         "put_oi": 858,
@@ -12494,7 +12494,7 @@
       },
       {
         "strike": 4080,
-        "call_vol": 2,
+        "call_vol": 4,
         "put_vol": 1,
         "call_oi": 155,
         "put_oi": 100,
@@ -12674,7 +12674,7 @@
       },
       {
         "strike": 4180,
-        "call_vol": 2,
+        "call_vol": 4,
         "put_vol": 1,
         "call_oi": 131,
         "put_oi": 112,
@@ -16450,7 +16450,7 @@
       {
         "strike": 3500,
         "call_vol": 0,
-        "put_vol": 16,
+        "put_vol": 76,
         "call_oi": 0,
         "put_oi": 17,
         "call_iv": null,
@@ -16522,7 +16522,7 @@
       {
         "strike": 3700,
         "call_vol": 0,
-        "put_vol": 20,
+        "put_vol": 2,
         "call_oi": 0,
         "put_oi": 15,
         "call_iv": null,
@@ -17108,7 +17108,7 @@
       },
       {
         "strike": 4200,
-        "call_vol": 16,
+        "call_vol": 17,
         "put_vol": 0,
         "call_oi": 15,
         "put_oi": 0,
@@ -19116,7 +19116,7 @@
       },
       {
         "strike": 3975,
-        "call_vol": 6,
+        "call_vol": 8,
         "put_vol": 0,
         "call_oi": 15,
         "put_oi": 1,
@@ -19125,7 +19125,7 @@
       },
       {
         "strike": 4000,
-        "call_vol": 1,
+        "call_vol": 5,
         "put_vol": 0,
         "call_oi": 60,
         "put_oi": 0,
@@ -19398,7 +19398,7 @@
       {
         "strike": 3600,
         "call_vol": 0,
-        "put_vol": 51,
+        "put_vol": 52,
         "call_oi": 0,
         "put_oi": 1,
         "call_iv": null,
@@ -19948,7 +19948,7 @@
       },
       {
         "strike": 4000,
-        "call_vol": 5,
+        "call_vol": 6,
         "put_vol": 0,
         "call_oi": 66,
         "put_oi": 0,
@@ -20547,7 +20547,7 @@
       {
         "strike": 2750,
         "call_vol": 18,
-        "put_vol": 1,
+        "put_vol": 3,
         "call_oi": 0,
         "put_oi": 177,
         "call_iv": null,
@@ -20853,7 +20853,7 @@
       {
         "strike": 3075,
         "call_vol": 0,
-        "put_vol": 1,
+        "put_vol": 9,
         "call_oi": 0,
         "put_oi": 24,
         "call_iv": null,
@@ -20898,7 +20898,7 @@
       {
         "strike": 3100,
         "call_vol": 1,
-        "put_vol": 16,
+        "put_vol": 20,
         "call_oi": 22,
         "put_oi": 2045,
         "call_iv": null,
@@ -21078,7 +21078,7 @@
       {
         "strike": 3200,
         "call_vol": 0,
-        "put_vol": 224,
+        "put_vol": 761,
         "call_oi": 5,
         "put_oi": 664,
         "call_iv": null,
@@ -21096,7 +21096,7 @@
       {
         "strike": 3210,
         "call_vol": 0,
-        "put_vol": 1,
+        "put_vol": 2,
         "call_oi": 0,
         "put_oi": 89,
         "call_iv": null,
@@ -21168,7 +21168,7 @@
       {
         "strike": 3250,
         "call_vol": 0,
-        "put_vol": 188,
+        "put_vol": 194,
         "call_oi": 0,
         "put_oi": 731,
         "call_iv": null,
@@ -21258,7 +21258,7 @@
       {
         "strike": 3300,
         "call_vol": 1,
-        "put_vol": 99,
+        "put_vol": 109,
         "call_oi": 2,
         "put_oi": 976,
         "call_iv": null,
@@ -21339,7 +21339,7 @@
       {
         "strike": 3345,
         "call_vol": 0,
-        "put_vol": 32,
+        "put_vol": 34,
         "call_oi": 0,
         "put_oi": 36,
         "call_iv": null,
@@ -21438,7 +21438,7 @@
       {
         "strike": 3400,
         "call_vol": 0,
-        "put_vol": 125,
+        "put_vol": 135,
         "call_oi": 0,
         "put_oi": 974,
         "call_iv": null,
@@ -21483,7 +21483,7 @@
       {
         "strike": 3425,
         "call_vol": 0,
-        "put_vol": 8,
+        "put_vol": 10,
         "call_oi": 1,
         "put_oi": 114,
         "call_iv": null,
@@ -21528,7 +21528,7 @@
       {
         "strike": 3450,
         "call_vol": 1,
-        "put_vol": 46,
+        "put_vol": 57,
         "call_oi": 133,
         "put_oi": 1501,
         "call_iv": null,
@@ -21600,7 +21600,7 @@
       {
         "strike": 3490,
         "call_vol": 1,
-        "put_vol": 13,
+        "put_vol": 16,
         "call_oi": 111,
         "put_oi": 477,
         "call_iv": null,
@@ -21618,7 +21618,7 @@
       {
         "strike": 3500,
         "call_vol": 1,
-        "put_vol": 419,
+        "put_vol": 967,
         "call_oi": 435,
         "put_oi": 7316,
         "call_iv": null,
@@ -21663,7 +21663,7 @@
       {
         "strike": 3525,
         "call_vol": 116,
-        "put_vol": 1,
+        "put_vol": 2,
         "call_oi": 28,
         "put_oi": 91,
         "call_iv": null,
@@ -21690,7 +21690,7 @@
       {
         "strike": 3540,
         "call_vol": 5,
-        "put_vol": 11,
+        "put_vol": 14,
         "call_oi": 6,
         "put_oi": 69,
         "call_iv": null,
@@ -21708,7 +21708,7 @@
       {
         "strike": 3550,
         "call_vol": 7,
-        "put_vol": 24,
+        "put_vol": 31,
         "call_oi": 202,
         "put_oi": 1752,
         "call_iv": null,
@@ -21798,7 +21798,7 @@
       {
         "strike": 3600,
         "call_vol": 3,
-        "put_vol": 247,
+        "put_vol": 252,
         "call_oi": 4035,
         "put_oi": 2176,
         "call_iv": null,
@@ -21842,8 +21842,8 @@
       },
       {
         "strike": 3625,
-        "call_vol": 14,
-        "put_vol": 21,
+        "call_vol": 6,
+        "put_vol": 22,
         "call_oi": 715,
         "put_oi": 165,
         "call_iv": null,
@@ -21860,7 +21860,7 @@
       },
       {
         "strike": 3635,
-        "call_vol": 5,
+        "call_vol": 2,
         "put_vol": 9,
         "call_oi": 11,
         "put_oi": 49,
@@ -21888,7 +21888,7 @@
       {
         "strike": 3650,
         "call_vol": 13,
-        "put_vol": 107,
+        "put_vol": 110,
         "call_oi": 298,
         "put_oi": 763,
         "call_iv": null,
@@ -21932,8 +21932,8 @@
       },
       {
         "strike": 3675,
-        "call_vol": 5,
-        "put_vol": 5,
+        "call_vol": 1,
+        "put_vol": 31,
         "call_oi": 278,
         "put_oi": 246,
         "call_iv": null,
@@ -21941,8 +21941,8 @@
       },
       {
         "strike": 3680,
-        "call_vol": 8,
-        "put_vol": 12,
+        "call_vol": 9,
+        "put_vol": 37,
         "call_oi": 17,
         "put_oi": 70,
         "call_iv": null,
@@ -21950,7 +21950,7 @@
       },
       {
         "strike": 3685,
-        "call_vol": 26,
+        "call_vol": 28,
         "put_vol": 16,
         "call_oi": 84,
         "put_oi": 71,
@@ -21959,7 +21959,7 @@
       },
       {
         "strike": 3690,
-        "call_vol": 22,
+        "call_vol": 24,
         "put_vol": 11,
         "call_oi": 30,
         "put_oi": 121,
@@ -21977,8 +21977,8 @@
       },
       {
         "strike": 3700,
-        "call_vol": 59,
-        "put_vol": 122,
+        "call_vol": 65,
+        "put_vol": 123,
         "call_oi": 1139,
         "put_oi": 1786,
         "call_iv": null,
@@ -22014,7 +22014,7 @@
       {
         "strike": 3720,
         "call_vol": 13,
-        "put_vol": 18,
+        "put_vol": 23,
         "call_oi": 97,
         "put_oi": 137,
         "call_iv": null,
@@ -22022,7 +22022,7 @@
       },
       {
         "strike": 3725,
-        "call_vol": 10,
+        "call_vol": 11,
         "put_vol": 15,
         "call_oi": 30,
         "put_oi": 222,
@@ -22040,7 +22040,7 @@
       },
       {
         "strike": 3735,
-        "call_vol": 19,
+        "call_vol": 21,
         "put_vol": 21,
         "call_oi": 7,
         "put_oi": 30,
@@ -22067,7 +22067,7 @@
       },
       {
         "strike": 3750,
-        "call_vol": 42,
+        "call_vol": 48,
         "put_vol": 63,
         "call_oi": 526,
         "put_oi": 1084,
@@ -22113,7 +22113,7 @@
       {
         "strike": 3775,
         "call_vol": 6,
-        "put_vol": 3,
+        "put_vol": 4,
         "call_oi": 72,
         "put_oi": 43,
         "call_iv": null,
@@ -22158,7 +22158,7 @@
       {
         "strike": 3800,
         "call_vol": 114,
-        "put_vol": 2,
+        "put_vol": 4,
         "call_oi": 1708,
         "put_oi": 1152,
         "call_iv": null,
@@ -22202,7 +22202,7 @@
       },
       {
         "strike": 3825,
-        "call_vol": 1,
+        "call_vol": 2,
         "put_vol": 2,
         "call_oi": 180,
         "put_oi": 620,
@@ -22274,7 +22274,7 @@
       },
       {
         "strike": 3865,
-        "call_vol": 10,
+        "call_vol": 1,
         "put_vol": 2,
         "call_oi": 94,
         "put_oi": 42,
@@ -22283,7 +22283,7 @@
       },
       {
         "strike": 3870,
-        "call_vol": 1,
+        "call_vol": 3,
         "put_vol": 1,
         "call_oi": 40,
         "put_oi": 386,
@@ -22319,7 +22319,7 @@
       },
       {
         "strike": 3890,
-        "call_vol": 7,
+        "call_vol": 21,
         "put_vol": 1,
         "call_oi": 194,
         "put_oi": 74,
@@ -22337,7 +22337,7 @@
       },
       {
         "strike": 3900,
-        "call_vol": 157,
+        "call_vol": 211,
         "put_vol": 5,
         "call_oi": 4372,
         "put_oi": 628,
@@ -22356,7 +22356,7 @@
       {
         "strike": 3910,
         "call_vol": 2,
-        "put_vol": 52,
+        "put_vol": 1,
         "call_oi": 110,
         "put_oi": 61,
         "call_iv": null,
@@ -22400,7 +22400,7 @@
       },
       {
         "strike": 3935,
-        "call_vol": 7,
+        "call_vol": 1,
         "put_vol": 5,
         "call_oi": 48,
         "put_oi": 37,
@@ -22418,7 +22418,7 @@
       },
       {
         "strike": 3945,
-        "call_vol": 4,
+        "call_vol": 5,
         "put_vol": 1,
         "call_oi": 17,
         "put_oi": 10,
@@ -22427,8 +22427,8 @@
       },
       {
         "strike": 3950,
-        "call_vol": 46,
-        "put_vol": 1,
+        "call_vol": 51,
+        "put_vol": 23,
         "call_oi": 1209,
         "put_oi": 1524,
         "call_iv": null,
@@ -22499,7 +22499,7 @@
       },
       {
         "strike": 3990,
-        "call_vol": 27,
+        "call_vol": 41,
         "put_vol": 1,
         "call_oi": 169,
         "put_oi": 69,
@@ -22517,7 +22517,7 @@
       },
       {
         "strike": 4000,
-        "call_vol": 274,
+        "call_vol": 276,
         "put_vol": 4,
         "call_oi": 5216,
         "put_oi": 1203,
@@ -22562,8 +22562,8 @@
       },
       {
         "strike": 4025,
-        "call_vol": 29,
-        "put_vol": 4,
+        "call_vol": 33,
+        "put_vol": 2,
         "call_oi": 101,
         "put_oi": 80,
         "call_iv": null,
@@ -22571,7 +22571,7 @@
       },
       {
         "strike": 4030,
-        "call_vol": 12,
+        "call_vol": 17,
         "put_vol": 3,
         "call_oi": 76,
         "put_oi": 82,
@@ -22607,7 +22607,7 @@
       },
       {
         "strike": 4050,
-        "call_vol": 46,
+        "call_vol": 50,
         "put_vol": 1579,
         "call_oi": 1897,
         "put_oi": 1871,
@@ -22697,7 +22697,7 @@
       },
       {
         "strike": 4100,
-        "call_vol": 174,
+        "call_vol": 180,
         "put_vol": 5,
         "call_oi": 2346,
         "put_oi": 1049,
@@ -22769,7 +22769,7 @@
       },
       {
         "strike": 4140,
-        "call_vol": 14,
+        "call_vol": 17,
         "put_vol": 7,
         "call_oi": 99,
         "put_oi": 340,
@@ -22787,8 +22787,8 @@
       },
       {
         "strike": 4150,
-        "call_vol": 95,
-        "put_vol": 1,
+        "call_vol": 96,
+        "put_vol": 2,
         "call_oi": 1323,
         "put_oi": 483,
         "call_iv": null,
@@ -22823,7 +22823,7 @@
       },
       {
         "strike": 4170,
-        "call_vol": 10,
+        "call_vol": 12,
         "put_vol": 6,
         "call_oi": 57,
         "put_oi": 41,
@@ -22877,7 +22877,7 @@
       },
       {
         "strike": 4200,
-        "call_vol": 176,
+        "call_vol": 179,
         "put_vol": 6,
         "call_oi": 3617,
         "put_oi": 551,
@@ -23057,7 +23057,7 @@
       },
       {
         "strike": 4300,
-        "call_vol": 138,
+        "call_vol": 243,
         "put_vol": 2,
         "call_oi": 2215,
         "put_oi": 242,
@@ -23237,7 +23237,7 @@
       },
       {
         "strike": 4400,
-        "call_vol": 48,
+        "call_vol": 49,
         "put_vol": 4,
         "call_oi": 2273,
         "put_oi": 564,
@@ -23453,7 +23453,7 @@
       },
       {
         "strike": 4520,
-        "call_vol": 6,
+        "call_vol": 2,
         "put_vol": 0,
         "call_oi": 181,
         "put_oi": 50,
@@ -23579,7 +23579,7 @@
       },
       {
         "strike": 4590,
-        "call_vol": 3,
+        "call_vol": 1,
         "put_vol": 0,
         "call_oi": 265,
         "put_oi": 0,
@@ -23597,7 +23597,7 @@
       },
       {
         "strike": 4600,
-        "call_vol": 2,
+        "call_vol": 10,
         "put_vol": 3,
         "call_oi": 3737,
         "put_oi": 164,
@@ -23615,7 +23615,7 @@
       },
       {
         "strike": 4610,
-        "call_vol": 1,
+        "call_vol": 2,
         "put_vol": 0,
         "call_oi": 183,
         "put_oi": 0,
@@ -26210,7 +26210,7 @@
       {
         "strike": 2750,
         "call_vol": 0,
-        "put_vol": 2,
+        "put_vol": 1,
         "call_oi": 0,
         "put_oi": 96,
         "call_iv": null,
@@ -26498,7 +26498,7 @@
       {
         "strike": 3300,
         "call_vol": 0,
-        "put_vol": 8,
+        "put_vol": 11,
         "call_oi": 17,
         "put_oi": 913,
         "call_iv": null,
@@ -26714,7 +26714,7 @@
       {
         "strike": 3420,
         "call_vol": 0,
-        "put_vol": 14,
+        "put_vol": 1,
         "call_oi": 0,
         "put_oi": 92,
         "call_iv": null,
@@ -26876,7 +26876,7 @@
       {
         "strike": 3510,
         "call_vol": 4,
-        "put_vol": 1,
+        "put_vol": 2,
         "call_oi": 4,
         "put_oi": 12,
         "call_iv": null,
@@ -27038,7 +27038,7 @@
       {
         "strike": 3600,
         "call_vol": 1,
-        "put_vol": 2,
+        "put_vol": 202,
         "call_oi": 109,
         "put_oi": 1620,
         "call_iv": null,
@@ -27128,7 +27128,7 @@
       {
         "strike": 3650,
         "call_vol": 1,
-        "put_vol": 3,
+        "put_vol": 15,
         "call_oi": 300,
         "put_oi": 685,
         "call_iv": null,
@@ -27218,7 +27218,7 @@
       {
         "strike": 3700,
         "call_vol": 2,
-        "put_vol": 86,
+        "put_vol": 88,
         "call_oi": 46,
         "put_oi": 1047,
         "call_iv": null,
@@ -27262,7 +27262,7 @@
       },
       {
         "strike": 3725,
-        "call_vol": 3,
+        "call_vol": 72,
         "put_vol": 72,
         "call_oi": 32,
         "put_oi": 72,
@@ -27406,7 +27406,7 @@
       },
       {
         "strike": 3805,
-        "call_vol": 2,
+        "call_vol": 1,
         "put_vol": 3,
         "call_oi": 40,
         "put_oi": 41,
@@ -27470,7 +27470,7 @@
       {
         "strike": 3840,
         "call_vol": 3,
-        "put_vol": 1,
+        "put_vol": 3,
         "call_oi": 13,
         "put_oi": 110,
         "call_iv": null,
@@ -27532,7 +27532,7 @@
       },
       {
         "strike": 3875,
-        "call_vol": 7,
+        "call_vol": 90,
         "put_vol": 1,
         "call_oi": 13,
         "put_oi": 54,
@@ -27541,7 +27541,7 @@
       },
       {
         "strike": 3880,
-        "call_vol": 24,
+        "call_vol": 1,
         "put_vol": 1,
         "call_oi": 54,
         "put_oi": 38,
@@ -28135,7 +28135,7 @@
       },
       {
         "strike": 4210,
-        "call_vol": 4,
+        "call_vol": 2,
         "put_vol": 1,
         "call_oi": 43,
         "put_oi": 1,
@@ -28162,7 +28162,7 @@
       },
       {
         "strike": 4225,
-        "call_vol": 2,
+        "call_vol": 4,
         "put_vol": 50,
         "call_oi": 56,
         "put_oi": 50,
@@ -28414,7 +28414,7 @@
       },
       {
         "strike": 4365,
-        "call_vol": 3,
+        "call_vol": 1,
         "put_vol": 0,
         "call_oi": 10,
         "put_oi": 0,
@@ -28441,7 +28441,7 @@
       },
       {
         "strike": 4380,
-        "call_vol": 2,
+        "call_vol": 1,
         "put_vol": 0,
         "call_oi": 14,
         "put_oi": 0,
@@ -28540,7 +28540,7 @@
       },
       {
         "strike": 4435,
-        "call_vol": 9,
+        "call_vol": 1,
         "put_vol": 0,
         "call_oi": 14,
         "put_oi": 0,
@@ -28567,7 +28567,7 @@
       },
       {
         "strike": 4450,
-        "call_vol": 4,
+        "call_vol": 5,
         "put_vol": 0,
         "call_oi": 619,
         "put_oi": 65,
@@ -28747,7 +28747,7 @@
       },
       {
         "strike": 4550,
-        "call_vol": 23,
+        "call_vol": 2,
         "put_vol": 0,
         "call_oi": 758,
         "put_oi": 0,
@@ -28873,7 +28873,7 @@
       },
       {
         "strike": 4620,
-        "call_vol": 3,
+        "call_vol": 1,
         "put_vol": 0,
         "call_oi": 18,
         "put_oi": 0,
@@ -31360,7 +31360,7 @@
       {
         "strike": 3225,
         "call_vol": 0,
-        "put_vol": 5,
+        "put_vol": 4,
         "call_oi": 0,
         "put_oi": 76,
         "call_iv": null,
@@ -31756,7 +31756,7 @@
       {
         "strike": 3485,
         "call_vol": 0,
-        "put_vol": 50,
+        "put_vol": 51,
         "call_oi": 0,
         "put_oi": 43,
         "call_iv": null,
@@ -32232,7 +32232,7 @@
       },
       {
         "strike": 3750,
-        "call_vol": 36,
+        "call_vol": 37,
         "put_vol": 52,
         "call_oi": 1246,
         "put_oi": 685,
@@ -32682,7 +32682,7 @@
       },
       {
         "strike": 4000,
-        "call_vol": 32,
+        "call_vol": 34,
         "put_vol": 7,
         "call_oi": 2212,
         "put_oi": 679,
@@ -32862,7 +32862,7 @@
       },
       {
         "strike": 4100,
-        "call_vol": 100,
+        "call_vol": 102,
         "put_vol": 3,
         "call_oi": 464,
         "put_oi": 825,
@@ -33573,7 +33573,7 @@
       },
       {
         "strike": 4495,
-        "call_vol": 3,
+        "call_vol": 2,
         "put_vol": 2,
         "call_oi": 15,
         "put_oi": 10,
@@ -37419,7 +37419,7 @@
       {
         "strike": 3910,
         "call_vol": 5,
-        "put_vol": 0,
+        "put_vol": 2,
         "call_oi": 5,
         "put_oi": 0,
         "call_iv": null,
@@ -144380,5 +144380,5 @@
     ]
   },
   "updated_by": "github-actions-via-worker",
-  "updated_at_utc": "2026-12-14T18:55:06.293619+00:00"
+  "updated_at_utc": "2026-12-14T20:13:45.601768+00:00"
 }
